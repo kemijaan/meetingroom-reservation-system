@@ -1,0 +1,8 @@
+-- Substitute the selected schema and an existing dedicated reporting account.
+-- Grant the account only these SELECT privileges and keep the view definer available.
+GRANT SELECT ON reservation_dev.v_all_reservations TO 'reservation_inspector'@'localhost';
+GRANT SELECT ON reservation_dev.v_pending_reservations TO 'reservation_inspector'@'localhost';
+GRANT SELECT ON reservation_dev.v_approved_reservations TO 'reservation_inspector'@'localhost';
+GRANT SELECT ON reservation_dev.v_rejected_reservations TO 'reservation_inspector'@'localhost';
+GRANT SELECT ON reservation_dev.v_cancelled_reservations TO 'reservation_inspector'@'localhost';
+GRANT SELECT ON reservation_dev.v_deleted_reservations TO 'reservation_inspector'@'localhost';

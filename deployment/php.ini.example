@@ -1,0 +1,19 @@
+; Apply these values in the actual PHP/FPM configuration, before request parsing.
+display_errors = Off
+display_startup_errors = Off
+log_errors = On
+expose_php = Off
+session.upload_progress.enabled = Off
+session.use_strict_mode = On
+session.use_only_cookies = On
+session.use_trans_sid = Off
+session.cookie_secure = On
+session.cookie_httponly = On
+session.cookie_samesite = Lax
+upload_max_filesize = 5M
+post_max_size = 6M
+max_file_uploads = 1
+max_input_time = 30
+max_execution_time = 30
+memory_limit = 128M
+; Set upload_tmp_dir and error_log to writable private paths outside public/.
