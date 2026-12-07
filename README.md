@@ -2,6 +2,8 @@
 
 > From paper-based applications to a maintainable digital reservation system.
 
+![PHP](https://img.shields.io/badge/PHP-8-777BB4?logo=php&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-InnoDB-003545?logo=mariadb) ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black) ![Interface](https://img.shields.io/badge/Interface-Bahasa_Melayu-176B52)
+
 A meeting room reservation system originally developed during my Computer Science diploma internship at the Integrated Regional Samarahan Development Agency (IRSDA), Sarawak, Malaysia. Version 2 revisits the original application with an emphasis on readable source code, reliable reservation management and a more intuitive user experience.
 
 **Developer:** [Mirza Affandi bin Majuri](https://github.com/kemijaan)
